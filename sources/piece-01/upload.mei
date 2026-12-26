@@ -1,0 +1,971 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/dev/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="6.0-dev">
+   <meiHead xml:id="m1uz7g84">
+      <fileDesc xml:id="fl9pbhr">
+         <titleStmt xml:id="toy17jy">
+            <title>Lied im Mai</title>
+            <respStmt>
+               <persName role="composer">Test Composer</persName>
+               <persName role="lyricist">H. Heine</persName>
+            </respStmt>
+         </titleStmt>
+         <pubStmt xml:id="p1gowpm9">
+            <availability>
+               <distributor>CC0 1.0</distributor>
+            </availability>
+         </pubStmt>
+      </fileDesc>
+      <encodingDesc xml:id="e13onfwo">
+         <appInfo xml:id="a19j3ez4">
+            <application xml:id="a4t6hm7" isodate="2026-12-26T16:13:33" version="6.4.0-33d1633">
+               <name xml:id="n1xt87qi">Verovio</name>
+               <p xml:id="p1sw1a81">Transcoded from MusicXML</p>
+            </application>
+         </appInfo>
+      </encodingDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv xml:id="m1r039qg">
+            <score xml:id="nvd5f16">
+               <scoreDef xml:id="opcy3hu">
+                  <staffGrp xml:id="razs9kv">
+                     <staffDef xml:id="P1" n="1" lines="5" ppq="12">
+                        <label xml:id="s175fgor">Violine</label>
+                        <clef xml:id="cihu8vi" shape="G" line="2" />
+                        <keySig xml:id="drzli81" sig="1s" />
+                        <meterSig xml:id="e1b826qb" count="3" unit="4" />
+                     </staffDef>
+                     <staffGrp xml:id="P2" bar.thru="true">
+                        <grpSym xml:id="w1bxle0a" symbol="brace" />
+                        <label xml:id="z1lck6m1">Klavier</label>
+                        <staffDef xml:id="c1rkwk4d" n="2" lines="5" ppq="12">
+                           <clef xml:id="jyt6d66" shape="G" line="2" />
+                           <keySig xml:id="kman126" sig="1s" />
+                           <meterSig xml:id="l1i0lt42" count="3" unit="4" />
+                        </staffDef>
+                        <staffDef xml:id="m73icj3" n="3" lines="5" ppq="12">
+                           <clef xml:id="t9apbqh" shape="F" line="4" />
+                           <keySig xml:id="u1re270q" sig="1s" />
+                           <meterSig xml:id="v1cxyesx" count="3" unit="4" />
+                        </staffDef>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section xml:id="p1ar0hl4">
+                  <expansion plist="#z36ac9c #a1nldsym #b1rwtj8g #a1nldsym #c6390qr #da6zjb9" xml:id="efxky4j" />
+                  <pb xml:id="q3xxflk" />
+                  <section xml:id="z36ac9c">
+                     <measure xml:id="f1jw7ir9" metcon="false" n="0">
+                        <mNum xml:id="op61uko" />
+                        <staff xml:id="p1a35e5j" n="1">
+                           <layer xml:id="qddsgce" n="1">
+                              <note xml:id="r10hz1qh" dur.ppq="12" dur="4" oct="5" pname="e">
+                                 <verse xml:id="suwke05" n="1">
+                                    <syl xml:id="ts1eesx" con="s" wordpos="s">Im</syl>
+                                 </verse>
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="hammxny" n="2">
+                           <layer xml:id="jfmv8dg" n="1">
+                              <rest xml:id="k9ozcy2" dur.ppq="12" dur="4" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="i1s0cqyl" n="3">
+                           <layer xml:id="lgj71k4" n="5">
+                              <rest xml:id="mahy1i6" dur.ppq="12" dur="4" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="v1aod4yg" n="1">
+                        <staff xml:id="ett7a5e" n="1">
+                           <layer xml:id="k11000o4" n="1">
+                              <note xml:id="l11agmzq" dur.ppq="24" dur="2" oct="4" pname="f" accid.ges="s">
+                                 <verse xml:id="nsgo9w7" n="1">
+                                    <syl xml:id="oszmhiy" con="s" wordpos="s">der</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="q1cs18t" dur.ppq="12" dur="4" oct="4" pname="a">
+                                 <artic xml:id="r126lnjw" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="w1o2v87z" n="2">
+                           <layer xml:id="y1voxzw9" n="1">
+                              <rest xml:id="z4iyuvz" dur.ppq="12" dur="4" />
+                              <chord xml:id="b1cyooqf" dur.ppq="12" dur="4">
+                                 <note xml:id="aubigem" oct="4" pname="g" />
+                                 <note xml:id="c3j2vay" oct="4" pname="b" />
+                                 <note xml:id="dyb3s03" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="f8sywqu" dur.ppq="12" dur="4">
+                                 <note xml:id="e17gbsip" oct="4" pname="g" />
+                                 <note xml:id="gc4qphf" oct="4" pname="b" />
+                                 <note xml:id="h1d6abzs" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="x10rlhfw" n="3">
+                           <layer xml:id="i8y45p6" n="5">
+                              <note xml:id="j1s0r4bv" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                        <tempo xml:id="f1m2flg4" place="above" staff="1" tstamp="1" xml:lang="it" midi.bpm="80">
+                           <rend xml:id="g1u67xai" fontweight="bold">Andante</rend>
+                        </tempo>
+                        <dynam xml:id="i1j32s96" place="below" staff="1" tstamp="1" vgrp="2000">p</dynam>
+                     </measure>
+                     <measure xml:id="sr98x82" n="2">
+                        <staff xml:id="b1inxtw" n="1">
+                           <layer xml:id="c2ijx7e" n="1">
+                              <note xml:id="dyxgomu" dur.ppq="12" dur="4" oct="5" pname="e">
+                                 <verse xml:id="ehmyuk3" n="1">
+                                    <syl xml:id="f120v0v4" con="s" wordpos="s">schö</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="iivzi8o" dur.ppq="12" dur="4" oct="4" pname="g" />
+                              <note xml:id="jji3yqq" dur.ppq="12" dur="4" oct="5" pname="c" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="t1on7gly" n="2">
+                           <layer xml:id="v14iqlru" n="1">
+                              <rest xml:id="wfu8aep" dur.ppq="12" dur="4" />
+                              <chord xml:id="y1i9k4gx" dur.ppq="12" dur="4">
+                                 <note xml:id="x1agsoar" oct="4" pname="d" />
+                                 <note xml:id="zudkeio" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="b18i40w7" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="d3hz4lq" dur.ppq="12" dur="4">
+                                 <note xml:id="c4vwy0w" oct="4" pname="d" />
+                                 <note xml:id="e89ploe" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="goejkvv" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="uj1jjr6" n="3">
+                           <layer xml:id="h1vdnu2u" n="5">
+                              <note xml:id="iydoan" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="h1xx7tha" startid="#dyxgomu" endid="#iivzi8o" />
+                     </measure>
+                     <measure xml:id="k15fkfel" n="3">
+                        <staff xml:id="t141oyzy" n="1">
+                           <layer xml:id="u1xs3c0q" n="1">
+                              <note xml:id="v1k1le34" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s">
+                                 <verse xml:id="x15p3siy" n="1">
+                                    <syl xml:id="y14s65ta" con="s" wordpos="s">nen</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="bje0y17" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="dz9xpf" dur.ppq="12" dur="4" oct="5" pname="c" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s2ewie1" n="2">
+                           <layer xml:id="ugvzk3g" n="1">
+                              <rest xml:id="vi4fj7o" dur.ppq="12" dur="4" />
+                              <chord xml:id="x138frqg" dur.ppq="12" dur="4">
+                                 <note xml:id="w8li09d" oct="4" pname="g" />
+                                 <note xml:id="y11h4uhs" oct="4" pname="b" />
+                                 <note xml:id="z1iqmcsw" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="b1ynt8l8" dur.ppq="12" dur="4">
+                                 <note xml:id="ajqfgzs" oct="4" pname="g" />
+                                 <note xml:id="c1p23tqc" oct="4" pname="b" />
+                                 <note xml:id="d1jauat3" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="t1p51dua" n="3">
+                           <layer xml:id="e1i6lvgp" n="5">
+                              <note xml:id="fyctwqs" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="aqhprta" startid="#v1k1le34" endid="#bje0y17" />
+                     </measure>
+                     <measure xml:id="eage2du" n="4">
+                        <staff xml:id="niahttj" n="1">
+                           <layer xml:id="o1m4grfg" n="1">
+                              <tuplet xml:id="p4hnksa" num="3" numbase="2">
+                                 <note xml:id="q16fpgpf" dur.ppq="4" dur="8" oct="5" pname="c">
+                                    <verse xml:id="rgq7yve" n="1">
+                                       <syl xml:id="s10znd5r" con="s" wordpos="s">Mo</syl>
+                                    </verse>
+                                 </note>
+                                 <note xml:id="u1uwl3zv" dur.ppq="4" dur="8" oct="4" pname="b" />
+                                 <note xml:id="v45vg1f" dur.ppq="4" dur="8" oct="4" pname="g" />
+                              </tuplet>
+                              <note xml:id="wk1wm6l" dur.ppq="12" dur="4" oct="5" pname="c" />
+                              <note xml:id="x150xhv0" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="pkkfbci" n="2">
+                           <layer xml:id="rqo5vbe" n="1">
+                              <chord xml:id="t19vqfkn" dur.ppq="12" dur="4">
+                                 <note xml:id="s106mpdh" oct="4" pname="d" />
+                                 <note xml:id="u7fnoyf" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="wikn8uz" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="y1ffv9vv" dur.ppq="12" dur="4">
+                                 <note xml:id="xn6p3ft" oct="4" pname="d" />
+                                 <note xml:id="z14orfh4" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="b1pglwt8" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="d1kwhknj" dur.ppq="12" dur="4">
+                                 <note xml:id="c1ak3mwl" oct="4" pname="d" />
+                                 <note xml:id="es6wkqe" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="g1r9pr7g" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="q1dztpa2" n="3">
+                           <layer xml:id="h1062mb5" n="5">
+                              <note xml:id="iaagkg2" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </section>
+                  <sb xml:id="i11vzs98" />
+                  <section xml:id="a1nldsym">
+                     <measure xml:id="yoj2ldj" left="rptstart" n="5">
+                        <staff xml:id="hg389qr" n="1">
+                           <layer xml:id="j1qdjv28" n="1">
+                              <note xml:id="k1wnnri1" dur.ppq="12" dur="4" oct="4" pname="g">
+                                 <verse xml:id="l14f5t1q" n="1">
+                                    <syl xml:id="mk6piea" con="s" wordpos="s">nat</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="p52t98d" dur.ppq="12" dur="4" oct="4" pname="g" />
+                              <note xml:id="q16geedl" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s6mycrv" n="2">
+                           <layer xml:id="u1iqjgb4" n="1">
+                              <chord xml:id="weoh0ch" dur.ppq="12" dur="4">
+                                 <note xml:id="v3gaf0v" oct="4" pname="g" />
+                                 <note xml:id="xb9izow" oct="4" pname="b" />
+                                 <note xml:id="y1oksa3p" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="akbtfuz" dur.ppq="12" dur="4">
+                                 <note xml:id="z1m0zz0c" oct="4" pname="g" />
+                                 <note xml:id="b6hm8g8" oct="4" pname="b" />
+                                 <note xml:id="c1pxmich" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="ebze1oi" dur.ppq="12" dur="4">
+                                 <note xml:id="dyvgvpx" oct="4" pname="g" />
+                                 <note xml:id="fvqtu2h" oct="4" pname="b" />
+                                 <note xml:id="g1ppyujx" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="tvhlxix" n="3">
+                           <layer xml:id="hoy2ps5" n="5">
+                              <note xml:id="i1ej9y2v" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="oshbu0r" startid="#k1wnnri1" endid="#p52t98d" />
+                     </measure>
+                     <measure xml:id="st2t9tl" n="6">
+                        <staff xml:id="bqp9koi" n="1">
+                           <layer xml:id="c1bgtox" n="1">
+                              <note xml:id="d1d3sw31" dur.ppq="12" dur="4" oct="4" pname="g">
+                                 <verse xml:id="enr4sof" n="1">
+                                    <syl xml:id="fw3n1du" con="s" wordpos="s">Mai</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="i6pgp2n" dur.ppq="12" dur="4" oct="4" pname="b" />
+                              <note xml:id="j1e0p1gw" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="s1wqblt3" n="2">
+                           <layer xml:id="u1yfokc2" n="1">
+                              <rest xml:id="v1hkcp5f" dur.ppq="12" dur="4" />
+                              <chord xml:id="xz5lmzw" dur.ppq="12" dur="4">
+                                 <note xml:id="w19qyzrn" oct="4" pname="c" />
+                                 <note xml:id="yfsmubi" oct="5" pname="e" />
+                                 <note xml:id="z1es1rjb" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="b1ms1cbx" dur.ppq="12" dur="4">
+                                 <note xml:id="agwxphg" oct="4" pname="c" />
+                                 <note xml:id="c6vouzl" oct="5" pname="e" />
+                                 <note xml:id="d1pia8qo" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="tnl1eug" n="3">
+                           <layer xml:id="e1w3ifk7" n="5">
+                              <note xml:id="f1o8wu9c" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="hlzjz56" startid="#d1d3sw31" endid="#i6pgp2n" />
+                     </measure>
+                     <measure xml:id="kmpixsa" n="7">
+                        <staff xml:id="t1gq4387" n="1">
+                           <layer xml:id="w1xr29n1" n="1">
+                              <note xml:id="x1f5sutx" dur.ppq="12" dur="4" oct="4" pname="g">
+                                 <verse xml:id="y1dy9sh" n="1">
+                                    <syl xml:id="znlfn61" con="s" wordpos="s">als</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="cdmz20d" dur.ppq="12" dur="4" oct="5" pname="e" />
+                              <note xml:id="dymizmr" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="p1fcg3fi" n="2">
+                           <layer xml:id="r194xc5t" n="1">
+                              <rest xml:id="s15wdgc2" dur.ppq="12" dur="4" />
+                              <chord xml:id="u2lwob5" dur.ppq="12" dur="4">
+                                 <note xml:id="ta5ozpw" oct="4" pname="d" />
+                                 <note xml:id="vb00mwg" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="xu5ykal" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="ze8q3on" dur.ppq="12" dur="4">
+                                 <note xml:id="y2v81s8" oct="4" pname="d" />
+                                 <note xml:id="a14a2cy4" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="c7epvbn" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="q1a37l3j" n="3">
+                           <layer xml:id="d1xvmwe9" n="5">
+                              <note xml:id="e1gzvdb3" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="ut8cne3" place="below" staff="1" tstamp="1" vgrp="2000">f</dynam>
+                        <slur xml:id="b1w21b2z" startid="#x1f5sutx" endid="#cdmz20d" />
+                     </measure>
+                     <measure xml:id="e1eanwte" n="8">
+                        <staff xml:id="n1lg8wza" n="1">
+                           <layer xml:id="orhsd9k" n="1">
+                              <note xml:id="p125wtwa" dur.ppq="24" dur="2" oct="5" pname="e">
+                                 <verse xml:id="q19l4uqd" n="1">
+                                    <syl xml:id="r1n0ok4j" con="s" wordpos="s">al</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="t1oyeurq" dur.ppq="12" dur="4" oct="5" pname="c">
+                                 <artic xml:id="uth12rk" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="o55ht4t" n="2">
+                           <layer xml:id="qf9uwih" n="1">
+                              <chord xml:id="s1qxcz3s" dur.ppq="12" dur="4">
+                                 <note xml:id="r1nd4aap" oct="4" pname="d" />
+                                 <note xml:id="teecvzi" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="v8xj7qn" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="xgyjq8n" dur.ppq="12" dur="4">
+                                 <note xml:id="ws9jvq6" oct="4" pname="d" />
+                                 <note xml:id="y1al6hgm" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="a1s1qosu" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="ccae1dj" dur.ppq="12" dur="4">
+                                 <note xml:id="b1eq8wjx" oct="4" pname="d" />
+                                 <note xml:id="d5nwb0v" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="f1327g2w" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="p1v7yj89" n="3">
+                           <layer xml:id="gnt4x50" n="5">
+                              <note xml:id="h1uoafbb" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="fsokpor" />
+                     <measure xml:id="v7jjdmw" n="9">
+                        <staff xml:id="e1sxha9b" n="1">
+                           <layer xml:id="gpbkyk9" n="1">
+                              <note xml:id="h1xxkeg3" dur.ppq="12" dur="4" oct="4" pname="g">
+                                 <verse xml:id="i1d9hxyq" n="1">
+                                    <syl xml:id="j1vijk54" con="s" wordpos="s">le</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="m1iaoe3d" dur.ppq="12" dur="4" oct="5" pname="d" />
+                              <note xml:id="n5d295k" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="r18soqnc" n="2">
+                           <layer xml:id="t1h4o5u7" n="1">
+                              <chord xml:id="v13rq130" dur.ppq="12" dur="4">
+                                 <note xml:id="u37ucdq" oct="4" pname="d" />
+                                 <note xml:id="wq75uph" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="y1e2luzk" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="a12tt921" dur.ppq="12" dur="4">
+                                 <note xml:id="zjzdgzu" oct="4" pname="d" />
+                                 <note xml:id="bv2s5nu" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="d1dcx6ps" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="ffnino1" dur.ppq="12" dur="4">
+                                 <note xml:id="evp49u7" oct="4" pname="d" />
+                                 <note xml:id="g1t9lnb" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="i1laec43" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sg500qu" n="3">
+                           <layer xml:id="j1btfkxw" n="5">
+                              <note xml:id="k50cdy3" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="l14umacz" startid="#h1xxkeg3" endid="#m1iaoe3d" />
+                     </measure>
+                     <measure xml:id="p1az5vu2" n="10">
+                        <staff xml:id="ybtyz9d" n="1">
+                           <layer xml:id="zau8ouj" n="1">
+                              <note xml:id="a6l0g0i" dots="1" dur.ppq="18" dur="4" oct="4" pname="f" accid.ges="s">
+                                 <verse xml:id="c1r2hfmx" n="1">
+                                    <syl xml:id="dk1jmad" con="s" wordpos="s">Knos</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="f1o2s4l7" dur.ppq="6" dur="8" oct="4" pname="g" />
+                              <note xml:id="g1yahkkc" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="u1ox5aom" n="2">
+                           <layer xml:id="w1bg9kx1" n="1">
+                              <rest xml:id="x1jmohgh" dur.ppq="12" dur="4" />
+                              <chord xml:id="z1jgedj1" dur.ppq="12" dur="4">
+                                 <note xml:id="y4awehl" oct="4" pname="c" />
+                                 <note xml:id="a1isvr39" oct="5" pname="e" />
+                                 <note xml:id="bmpicg2" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="dnyoxwd" dur.ppq="12" dur="4">
+                                 <note xml:id="c1tfflxu" oct="4" pname="c" />
+                                 <note xml:id="e6852je" oct="5" pname="e" />
+                                 <note xml:id="f1wa5mr9" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="v6c9kxv" n="3">
+                           <layer xml:id="gk1gg8f" n="5">
+                              <note xml:id="habqr6o" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </section>
+                  <ending xml:id="b1rwtj8g" lendsym="angledown" n="1">
+                     <measure xml:id="i11rxg38" right="rptend" n="11">
+                        <staff xml:id="r13cc02u" n="1">
+                           <layer xml:id="slyu7ux" n="1">
+                              <note xml:id="t19vjui8" dur.ppq="24" dur="2" oct="4" pname="a">
+                                 <verse xml:id="u1tga1ng" n="1">
+                                    <syl xml:id="ve104cu" con="s" wordpos="s">pen</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="x1919kg0" dur.ppq="12" dur="4" oct="4" pname="b">
+                                 <artic xml:id="y11k5jv1" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="r10qha6a" n="2">
+                           <layer xml:id="tppp742" n="1">
+                              <rest xml:id="uyaa26l" dur.ppq="12" dur="4" />
+                              <chord xml:id="w1jb1n07" dur.ppq="12" dur="4">
+                                 <note xml:id="v1xdswqj" oct="4" pname="g" />
+                                 <note xml:id="x1lnbt3l" oct="4" pname="b" />
+                                 <note xml:id="ynpzqxo" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="a1pmtm31" dur.ppq="12" dur="4">
+                                 <note xml:id="zqur002" oct="4" pname="g" />
+                                 <note xml:id="b1qntqyz" oct="4" pname="b" />
+                                 <note xml:id="c1wekpi4" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="sr34h9o" n="3">
+                           <layer xml:id="dcdemms" n="5">
+                              <note xml:id="e16x3ke3" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </ending>
+                  <ending xml:id="c6390qr" lendsym="none" n="2">
+                     <measure xml:id="zp2pcsf" right="dbl" n="12">
+                        <staff xml:id="isdzyar" n="1">
+                           <layer xml:id="jtwck4k" n="1">
+                              <note xml:id="k1rrshb8" dots="1" dur.ppq="18" dur="4" oct="4" pname="g">
+                                 <verse xml:id="lsqlpe1" n="1">
+                                    <syl xml:id="mslbkyp" con="s" wordpos="s">wun</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="ow0puik" dur.ppq="6" dur="8" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="qihelex" dur.ppq="12" dur="4" oct="5" pname="e" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1hzdx9m" n="2">
+                           <layer xml:id="qyn2cdu" n="1">
+                              <rest xml:id="rifbpo0" dur.ppq="12" dur="4" />
+                              <chord xml:id="t1gdkznk" dur.ppq="12" dur="4">
+                                 <note xml:id="s1vc6hx2" oct="4" pname="d" />
+                                 <note xml:id="uy89fio" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="wjeqapv" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="y1y48mpu" dur.ppq="12" dur="4">
+                                 <note xml:id="x12o636f" oct="4" pname="d" />
+                                 <note xml:id="zpp8k0n" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="b1a3nxe7" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="pquag0g" n="3">
+                           <layer xml:id="c9nxijv" n="5">
+                              <note xml:id="d11oqrxe" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </ending>
+                  <pb xml:id="b1rvbrz1" />
+                  <scoreDef xml:id="czgdhm3">
+                     <keySig xml:id="d1ko5ov" sig="2s" />
+                  </scoreDef>
+                  <section xml:id="da6zjb9">
+                     <measure xml:id="r1dlq7kh" n="13">
+                        <staff xml:id="a11f0mke" n="1">
+                           <layer xml:id="eb4xge7" n="1">
+                              <note xml:id="f1r4q7xf" dur.ppq="12" dur="4" oct="5" pname="c" accid.ges="s">
+                                 <verse xml:id="h5d0b07" n="1">
+                                    <syl xml:id="ifwxrye" con="s" wordpos="s">der</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="lqgfnaz" dur.ppq="12" dur="4" oct="4" pname="g" />
+                              <note xml:id="m1f0rz7r" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="nb3s6vo" n="2">
+                           <layer xml:id="pp812ci" n="1">
+                              <chord xml:id="r1qmfbt4" dur.ppq="12" dur="4">
+                                 <note xml:id="q1wpvz1l" oct="4" pname="g" />
+                                 <note xml:id="sxob0zm" oct="4" pname="b" />
+                                 <note xml:id="t16dwzak" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="v1nhvxs7" dur.ppq="12" dur="4">
+                                 <note xml:id="unwhrou" oct="4" pname="g" />
+                                 <note xml:id="w14n2qcn" oct="4" pname="b" />
+                                 <note xml:id="x13ae5t1" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="z1wims1k" dur.ppq="12" dur="4">
+                                 <note xml:id="yuyk9ha" oct="4" pname="g" />
+                                 <note xml:id="a9dwxtp" oct="4" pname="b" />
+                                 <note xml:id="b7fvrqi" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1lfvsao" n="3">
+                           <layer xml:id="c1j1egup" n="5">
+                              <note xml:id="d16u02e3" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="k1sf2nev" startid="#f1r4q7xf" endid="#lqgfnaz" />
+                     </measure>
+                     <measure xml:id="oik2ypp" n="14">
+                        <staff xml:id="x1u0ebs" n="1">
+                           <layer xml:id="a1hm9mxw" n="1">
+                              <note xml:id="b1ezwc50" dur.ppq="24" dur="2" oct="4" pname="f" accid.ges="s">
+                                 <verse xml:id="dra45pz" n="1">
+                                    <syl xml:id="e931n6o" con="s" wordpos="s">schö</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="g12j23vg" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s">
+                                 <artic xml:id="ilma5zh" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="n1p2jsm8" n="2">
+                           <layer xml:id="ppiaw1w" n="1">
+                              <chord xml:id="rgvptku" dur.ppq="12" dur="4">
+                                 <note xml:id="qg6jg86" oct="4" pname="g" />
+                                 <note xml:id="s12pjh6s" oct="4" pname="b" />
+                                 <note xml:id="t143jzoa" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="vfue783" dur.ppq="12" dur="4">
+                                 <note xml:id="uszg8qn" oct="4" pname="g" />
+                                 <note xml:id="w16x40nd" oct="4" pname="b" />
+                                 <note xml:id="x8znw49" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="z10ueuve" dur.ppq="12" dur="4">
+                                 <note xml:id="y176bub7" oct="4" pname="g" />
+                                 <note xml:id="a1ecpon2" oct="4" pname="b" />
+                                 <note xml:id="bjjztj3" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="og7e5p6" n="3">
+                           <layer xml:id="c16frrox" n="5">
+                              <note xml:id="d10tvl9o" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="y1d9gwoz" place="below" staff="1" tstamp="1" vgrp="2000">mf</dynam>
+                     </measure>
+                     <measure xml:id="jgxp7xq" n="15">
+                        <staff xml:id="s12ytp15" n="1">
+                           <layer xml:id="tfzb6xb" n="1">
+                              <note xml:id="u1a6odkv" dur.ppq="12" dur="4" oct="4" pname="b">
+                                 <verse xml:id="vzp4p9x" n="1">
+                                    <syl xml:id="w1u8kuow" con="s" wordpos="s">nen</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="z1qubq2x" dur.ppq="12" dur="4" oct="4" pname="g" />
+                              <note xml:id="a1ifi106" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="ntz7fze" n="2">
+                           <layer xml:id="p11ffe8c" n="1">
+                              <rest xml:id="q1ngnjlr" dur.ppq="12" dur="4" />
+                              <chord xml:id="t6o1vie" dur.ppq="12" dur="4">
+                                 <note xml:id="r1wc1gnq" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="u10fsqte" oct="5" pname="e" />
+                                 <note xml:id="v13y357b" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="y1i34u58" dur.ppq="12" dur="4">
+                                 <note xml:id="wmp8dq0" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="zd8wmus" oct="5" pname="e" />
+                                 <note xml:id="aquzbr7" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1mjir6i" n="3">
+                           <layer xml:id="b17pfnt4" n="5">
+                              <note xml:id="c10eauhj" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="y1c7z7ou" startid="#u1a6odkv" endid="#z1qubq2x" />
+                     </measure>
+                     <measure xml:id="bescum8" n="16">
+                        <staff xml:id="khyuxtn" n="1">
+                           <layer xml:id="ljjbvki" n="1">
+                              <note xml:id="m1v6dbps" dots="1" dur.ppq="18" dur="4" oct="4" pname="g">
+                                 <verse xml:id="nsvr4kj" n="1">
+                                    <syl xml:id="o1t7nhol" con="s" wordpos="s">Mo</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="qj9oydp" dur.ppq="6" dur="8" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="stxclwx" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="n13xkkvp" n="2">
+                           <layer xml:id="p1u3lybq" n="1">
+                              <rest xml:id="q21gqf" dur.ppq="12" dur="4" />
+                              <chord xml:id="tuk457q" dur.ppq="12" dur="4">
+                                 <note xml:id="r1g7k4vc" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="u1whz2fn" oct="5" pname="e" />
+                                 <note xml:id="v4svtsb" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="y10emeg9" dur.ppq="12" dur="4">
+                                 <note xml:id="w1ru47bz" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="zw5f0y5" oct="5" pname="e" />
+                                 <note xml:id="a9y65i6" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1s439jp" n="3">
+                           <layer xml:id="b16kbwms" n="5">
+                              <note xml:id="c1nr0b03" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <sb xml:id="dseox8s" />
+                     <measure xml:id="t13w7jbu" n="17">
+                        <staff xml:id="c1waxf8t" n="1">
+                           <layer xml:id="e6z5ne" n="1">
+                              <note xml:id="f1j7grxi" dur.ppq="12" dur="4" oct="5" pname="e">
+                                 <verse xml:id="glbaar5" n="1">
+                                    <syl xml:id="he9wjf1" con="s" wordpos="s">nat</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="k1b2k7qa" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="m1xi4pqb" dur.ppq="12" dur="4" oct="4" pname="a" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="n1jhwci6" n="2">
+                           <layer xml:id="p9do9lj" n="1">
+                              <rest xml:id="q1puvoup" dur.ppq="12" dur="4" />
+                              <chord xml:id="s1dbpznh" dur.ppq="12" dur="4">
+                                 <note xml:id="rf5fn84" oct="4" pname="d" />
+                                 <note xml:id="t1ezxjf0" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="v1kd44ly" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="xuggtd1" dur.ppq="12" dur="4">
+                                 <note xml:id="wdkaxk0" oct="4" pname="d" />
+                                 <note xml:id="ygjrbke" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="a13itetg" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="o1l5vedb" n="3">
+                           <layer xml:id="b1md6moc" n="5">
+                              <note xml:id="cbga8dq" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                        <slur xml:id="jkyvwya" startid="#f1j7grxi" endid="#k1b2k7qa" />
+                     </measure>
+                     <measure xml:id="n1wxm5n0" n="18">
+                        <staff xml:id="w197ilt8" n="1">
+                           <layer xml:id="xnyt4e9" n="1">
+                              <note xml:id="y4m4i1z" dots="1" dur.ppq="18" dur="4" oct="4" pname="a">
+                                 <verse xml:id="z1y8veki" n="1">
+                                    <syl xml:id="aik8omf" con="s" wordpos="s">Mai</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="c1qex49t" dur.ppq="6" dur="8" oct="4" pname="g" />
+                              <note xml:id="d14o5nif" dur.ppq="12" dur="4" oct="4" pname="a" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="m1amw1zg" n="2">
+                           <layer xml:id="o167ivcz" n="1">
+                              <rest xml:id="p8oa16f" dur.ppq="12" dur="4" />
+                              <chord xml:id="sgf046g" dur.ppq="12" dur="4">
+                                 <note xml:id="q1b0ral0" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="tnfigxk" oct="5" pname="e" />
+                                 <note xml:id="uqqyz2y" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="xhfrk9n" dur.ppq="12" dur="4">
+                                 <note xml:id="vb4usgs" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="y5e6bfo" oct="5" pname="e" />
+                                 <note xml:id="zxojdi0" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="nqxuzpy" n="3">
+                           <layer xml:id="a1rvw0a4" n="5">
+                              <note xml:id="bidlxdp" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="eelzn04" n="19">
+                        <staff xml:id="n1wzt4l6" n="1">
+                           <layer xml:id="o1wqsk12" n="1">
+                              <tuplet xml:id="peeszks" num="3" numbase="2">
+                                 <note xml:id="q3wd8q6" dur.ppq="4" dur="8" oct="4" pname="a">
+                                    <verse xml:id="r1poh7el" n="1">
+                                       <syl xml:id="s1gvw7rg" con="s" wordpos="s">als</syl>
+                                    </verse>
+                                 </note>
+                                 <note xml:id="u1ff97jf" dur.ppq="4" dur="8" oct="5" pname="e" />
+                                 <note xml:id="v1mwf5lq" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s" />
+                              </tuplet>
+                              <note xml:id="x1eiikql" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="z1od58s3" dur.ppq="12" dur="4" oct="5" pname="e" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="m8ht3ca" n="2">
+                           <layer xml:id="oghhrzc" n="1">
+                              <chord xml:id="q4gfx82" dur.ppq="12" dur="4">
+                                 <note xml:id="p1mddbx1" oct="4" pname="g" />
+                                 <note xml:id="r1a9xjyz" oct="4" pname="b" />
+                                 <note xml:id="s1g498gq" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="u1kxwa0o" dur.ppq="12" dur="4">
+                                 <note xml:id="t643lsa" oct="4" pname="g" />
+                                 <note xml:id="vzdrge5" oct="4" pname="b" />
+                                 <note xml:id="w1qbedk8" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="yagikb3" dur.ppq="12" dur="4">
+                                 <note xml:id="xig3bp6" oct="4" pname="g" />
+                                 <note xml:id="zdyqqr6" oct="4" pname="b" />
+                                 <note xml:id="a126hizu" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="n1u85om2" n="3">
+                           <layer xml:id="b16dqz72" n="5">
+                              <note xml:id="cfbeym2" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="a1yqqgv9" n="20">
+                        <staff xml:id="j11sxtv1" n="1">
+                           <layer xml:id="m1m9sgcr" n="1">
+                              <tuplet xml:id="nkb71vm" num="3" numbase="2">
+                                 <note xml:id="ow7y1am" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s">
+                                    <verse xml:id="q14y2coz" n="1">
+                                       <syl xml:id="r1cvjpdi" con="s" wordpos="s">al</syl>
+                                    </verse>
+                                 </note>
+                                 <note xml:id="t8sd8yz" dur.ppq="4" dur="8" oct="5" pname="d" />
+                                 <note xml:id="u1946onu" dur.ppq="4" dur="8" oct="4" pname="b" />
+                              </tuplet>
+                              <note xml:id="v119lqsn" dur.ppq="12" dur="4" oct="5" pname="e" />
+                              <note xml:id="web6kmk" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="m10svjke" n="2">
+                           <layer xml:id="o8029ie" n="1">
+                              <rest xml:id="p1c95lap" dur.ppq="12" dur="4" />
+                              <chord xml:id="r1ocmaom" dur.ppq="12" dur="4">
+                                 <note xml:id="q1oisodz" oct="4" pname="d" />
+                                 <note xml:id="s12772ws" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="ud5rbgj" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="w1er4d76" dur.ppq="12" dur="4">
+                                 <note xml:id="vblm7zt" oct="4" pname="d" />
+                                 <note xml:id="x6fdlcm" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="z1jlugjj" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="n1wn9otk" n="3">
+                           <layer xml:id="a1n0y9id" n="5">
+                              <note xml:id="bqx8w9b" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                        <dynam xml:id="kc5tnj8" place="below" staff="1" tstamp="1" vgrp="2000">pp</dynam>
+                     </measure>
+                     <sb xml:id="hctm601" />
+                     <measure xml:id="x9e0jgb" n="21">
+                        <staff xml:id="g1f65cl7" n="1">
+                           <layer xml:id="issvhom" n="1">
+                              <tuplet xml:id="jfhcr2d" num="3" numbase="2">
+                                 <note xml:id="k1t4hs7s" dur.ppq="4" dur="8" oct="4" pname="b">
+                                    <verse xml:id="l18wx9gp" n="1">
+                                       <syl xml:id="muv72rr" con="s" wordpos="s">le</syl>
+                                    </verse>
+                                 </note>
+                                 <note xml:id="orqau96" dur.ppq="4" dur="8" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="q1hokppp" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s" />
+                              </tuplet>
+                              <note xml:id="s18wb3sb" dur.ppq="12" dur="4" oct="5" pname="d" />
+                              <note xml:id="t18dddqf" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="li97ohb" n="2">
+                           <layer xml:id="nb8ox6i" n="1">
+                              <chord xml:id="q1gjy1ri" dur.ppq="12" dur="4">
+                                 <note xml:id="o1sfh83f" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="rzpc1v8" oct="5" pname="e" />
+                                 <note xml:id="s3cwdcz" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="vu3vsty" dur.ppq="12" dur="4">
+                                 <note xml:id="t1ttew3y" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="w832bw8" oct="5" pname="e" />
+                                 <note xml:id="x1ws3320" oct="4" pname="g" />
+                              </chord>
+                              <chord xml:id="a1qs4hta" dur.ppq="12" dur="4">
+                                 <note xml:id="yii0glu" oct="4" pname="c" accid.ges="s" />
+                                 <note xml:id="bvf046g" oct="5" pname="e" />
+                                 <note xml:id="c1yc2vuz" oct="4" pname="g" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="mymr8e2" n="3">
+                           <layer xml:id="d3zrmxb" n="5">
+                              <note xml:id="e1fxhwl9" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="vr9wazi" n="22">
+                        <staff xml:id="e121cn2y" n="1">
+                           <layer xml:id="fro70op" n="1">
+                              <note xml:id="g90l7a3" dur.ppq="24" dur="2" oct="4" pname="b">
+                                 <verse xml:id="hyqd272" n="1">
+                                    <syl xml:id="i12y610k" con="s" wordpos="s">Knos</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="ko58f6j" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s">
+                                 <artic xml:id="mn4h1w6" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="p4fbe70" n="2">
+                           <layer xml:id="r1gtmrhs" n="1">
+                              <rest xml:id="s1ep5uq7" dur.ppq="12" dur="4" />
+                              <chord xml:id="u8sung" dur.ppq="12" dur="4">
+                                 <note xml:id="t1vwwsld" oct="4" pname="d" />
+                                 <note xml:id="vs2ayi1" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="x31ypzk" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="zoojppv" dur.ppq="12" dur="4">
+                                 <note xml:id="y15nqb2" oct="4" pname="d" />
+                                 <note xml:id="a1nmpb5m" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="cx1q6zx" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="qfmar37" n="3">
+                           <layer xml:id="dyr6wdy" n="5">
+                              <note xml:id="euxlk27" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="nu8tjuo" n="23">
+                        <staff xml:id="w1da90xj" n="1">
+                           <layer xml:id="x1sgdwfd" n="1">
+                              <tuplet xml:id="y1v70m9a" num="3" numbase="2">
+                                 <note xml:id="z6aaqfx" dur.ppq="4" dur="8" oct="5" pname="e">
+                                    <verse xml:id="a165js7h" n="1">
+                                       <syl xml:id="bpk5l12" con="s" wordpos="s">pen</syl>
+                                    </verse>
+                                 </note>
+                                 <note xml:id="d1i9pmz4" dur.ppq="4" dur="8" oct="4" pname="a" />
+                                 <note xml:id="e16b8oov" dur.ppq="4" dur="8" oct="4" pname="f" accid.ges="s" />
+                              </tuplet>
+                              <note xml:id="gd9dl8l" dur.ppq="12" dur="4" oct="5" pname="d" />
+                              <note xml:id="h1c1gdd1" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="o138l9dk" n="2">
+                           <layer xml:id="q1qepcbl" n="1">
+                              <rest xml:id="rncjc7w" dur.ppq="12" dur="4" />
+                              <chord xml:id="txl7esc" dur.ppq="12" dur="4">
+                                 <note xml:id="s1ypzpz2" oct="4" pname="g" />
+                                 <note xml:id="u1c9ww55" oct="4" pname="b" />
+                                 <note xml:id="vejta83" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="x1rfq8q5" dur.ppq="12" dur="4">
+                                 <note xml:id="ws1p2tt" oct="4" pname="g" />
+                                 <note xml:id="y1arnucw" oct="4" pname="b" />
+                                 <note xml:id="z1hzf1y" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="p1gw85k6" n="3">
+                           <layer xml:id="ag82vew" n="5">
+                              <note xml:id="brsifq3" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                     </measure>
+                     <measure xml:id="isa64pz" right="end" n="24">
+                        <staff xml:id="r9v9r4j" n="1">
+                           <layer xml:id="s1h9kdng" n="1">
+                              <note xml:id="t1dw68vo" dur.ppq="24" dur="2" oct="4" pname="a">
+                                 <verse xml:id="u1rtnf5" n="1">
+                                    <syl xml:id="v1epd9l" con="s" wordpos="s">wun</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="x1bk90dg" dur.ppq="12" dur="4" oct="5" pname="d">
+                                 <artic xml:id="y1e3qqq0" artic="stacc" />
+                              </note>
+                           </layer>
+                        </staff>
+                        <staff xml:id="lrei8jq" n="2">
+                           <layer xml:id="nnf0oyn" n="1">
+                              <rest xml:id="o257ydn" dur.ppq="12" dur="4" />
+                              <chord xml:id="qykc50k" dur.ppq="12" dur="4">
+                                 <note xml:id="poqyhbl" oct="4" pname="g" />
+                                 <note xml:id="r1p5qa58" oct="4" pname="b" />
+                                 <note xml:id="snuq3fs" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="utedu56" dur.ppq="12" dur="4">
+                                 <note xml:id="t2wi6ou" oct="4" pname="g" />
+                                 <note xml:id="v187nxah" oct="4" pname="b" />
+                                 <note xml:id="wyvmku5" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="msfjlka" n="3">
+                           <layer xml:id="x1fm0zu4" n="5">
+                              <note xml:id="y1vkxhn5" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                           </layer>
+                        </staff>
+                     </measure>
+                  </section>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
